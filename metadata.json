@@ -1,0 +1,6 @@
+{
+  "name": "DWIVEDI SSC",
+  "description": "Educational batch app prototype for SSC & Railway exam preparation with auto-swiping batch banners, lectures, PDFs, mock test folders, access control, and an Admin View manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
