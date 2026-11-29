@@ -24,4 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "DWIVEDI SSC"
 
-include(":app")
+
